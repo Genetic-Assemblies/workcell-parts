@@ -1,6 +1,6 @@
 # L5AC plate sites
 
-Matches the precise deck locations of [PLT_CAR_L5AC](https://docs.pylabrobot.org/stable/resources/library/hamilton.html#plate-carriers).
+Matches the precise deck locations of [PLT_CAR_L5AC](https://docs.pylabrobot.org/stable/resources/library/hamilton.html#plate-carriers). Sketch origin is `(0, 0, 0)` in the PyLabRobot carrier definition.
 
 Top view of the sketch. Construction geometry is dashed. Points mark the site origins.
 

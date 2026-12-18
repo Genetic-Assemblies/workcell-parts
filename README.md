@@ -41,11 +41,11 @@ The sketch origin is `(0, 0, 0)` in a PyLabRobot carrier definition. Assignment 
 
 ## Carrier Module Footprints
 
-Precisely measured screw hole locations for anything mounted to a carrier. Renders are top views of the sketch.
+Precisely measured screw hole locations for anything mounted to a carrier. Renders are top views of the sketch. The Onshape origin is the XY center for all individual-module definitions.
 
 | | Part | Note | Onshape |
 | --- | --- | --- | --- |
-| [<img src="parts/l5ac-plate-sites/images/l5ac-plate-sites.png" alt="L5AC plate sites" width="420">](parts/l5ac-plate-sites/) | [L5AC plate sites](parts/l5ac-plate-sites/) | Matches the precise deck locations of [PLT_CAR_L5AC](https://docs.pylabrobot.org/stable/resources/library/hamilton.html#plate-carriers). | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/b0b0aef60e297a2c2d7271b1) |
+| [<img src="parts/l5ac-plate-sites/images/l5ac-plate-sites.png" alt="L5AC plate sites" width="420">](parts/l5ac-plate-sites/) | [L5AC plate sites](parts/l5ac-plate-sites/) | Matches the precise deck locations of [PLT_CAR_L5AC](https://docs.pylabrobot.org/stable/resources/library/hamilton.html#plate-carriers). Sketch origin is `(0, 0, 0)` in the PyLabRobot carrier definition. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/b0b0aef60e297a2c2d7271b1) |
 
 ## Maintenance parts
 
