@@ -12,9 +12,9 @@ A site that every channel must be able to pick has less travel as the head gets 
 
 The [range model](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/2c42b647f9e4d5b911b1a291) draws those limits on Onshape X, and stacks translucent green, yellow, and red. The overlap turns brown. The instrument is rotated 90° from that document, so the limits are Hamilton Y. Firmware Hamilton Y is Onshape X plus 60 mm, same sign. The document origin is firmware Y = 60 mm, not Y = 0. The numbers below are what you send.
 
-The figure uses those same edges, shifted by 60 mm, as solid bands, so the colors stay separate. Green is 8 channels, yellow is 12, red is 16.
+Those edges, shifted by 60 mm, are drawn on the L5AC plate sites. Green is 8 channels, yellow is 12, red is 16. The colors stay separate.
 
-<img src="images/hamilton-y-range.png" alt="Firmware Hamilton Y limits for random access from any channel: 8-channel 66.0 to 540.5 mm, 12-channel 102.0 to 504.5 mm, 16-channel 138.0 to 468.5 mm" width="920">
+<img src="images/hamilton-y-range.png" alt="Firmware Hamilton Y limits drawn on the L5AC plate sites: 8-channel 66.0 to 540.5 mm, 12-channel 102.0 to 504.5 mm, 16-channel 138.0 to 468.5 mm" width="920">
 
 | Channels | Band | Hamilton Y min | Hamilton Y max |
 | --- | --- | --- | --- |
