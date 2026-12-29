@@ -1,36 +1,29 @@
 # workcell-parts
 
-Public fixtures, carriers, nests, and mounts from the Genetic Assemblies workcell.
+Fixtures, carriers, nests, and mounts from the Genetic Assemblies workcell.
 
-Clone the Onshape document, edit your copy, and download the STL or STEP from Onshape. This repo stays light: a catalog, pictures, and notes. It is not a dump of every export.
-
-Software that drives the workcell is not here.
+Clone the Onshape document, edit your copy, and download the STL or STEP from Onshape. This repo stays light: a catalog, pictures, pylabrobot definition, and notes. It is not a dump of every export.
 
 ## Design for a liquid handler
 
-A site that every channel must be able to pick has less travel as the head gets wider. Channels are 9 mm apart, so the head span is (channels − 1) × 9 mm: 63 mm on an 8-channel head, 99 mm on 12, 135 mm on 16.
+Channels are 9 mm apart, so the head span is (channels − 1) × 9 mm. The [range model](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/2c42b647f9e4d5b911b1a291) draws each span in from the STAR channel limits, firmware Y = 6.0 mm and Y = 606.5 mm. The instrument is rotated 90° from that document, so Onshape X is Hamilton Y. Firmware Hamilton Y is Onshape X plus 63 mm, same sign. The document origin is firmware Y = 63 mm, not Y = 0.
 
-The [range model](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/2c42b647f9e4d5b911b1a291) draws those limits on Onshape X, and stacks translucent green, yellow, and red. The overlap turns brown. The instrument is rotated 90° from that document, so the limits are Hamilton Y. Firmware Hamilton Y is Onshape X plus 60 mm, same sign. The document origin is firmware Y = 60 mm, not Y = 0. The numbers below are what you send.
+<img src="images/hamilton-y-range.png" alt="Firmware Hamilton Y limits on the L5AC plate sites for 8, 10, 12, and 16 channels" width="920">
 
-Those edges, shifted by 60 mm, are drawn on the L5AC plate sites. Green is 8 channels, yellow is 12, red is 16. The colors stay separate.
+| Channels | Band | Span | Hamilton Y min | Hamilton Y max |
+| --- | --- | --- | --- | --- |
+| 8 | green | 63 mm | 69.0 mm | 543.5 mm |
+| 10 | blue | 81 mm | 87.0 mm | 525.5 mm |
+| 12 | yellow | 99 mm | 105.0 mm | 507.5 mm |
+| 16 | red | 135 mm | 141.0 mm | 471.5 mm |
 
-<img src="images/hamilton-y-range.png" alt="Firmware Hamilton Y limits drawn on the L5AC plate sites: 8-channel 66.0 to 540.5 mm, 12-channel 102.0 to 504.5 mm, 16-channel 138.0 to 468.5 mm" width="920">
+If random-access pipetting is required, ensure the center of the edgemost well is within these ranges. If plates are to be picked up by a random CO-RE gripper, ensure 6mm of space from the edge of the plate itself. >8ch robots require extra consideration on channel selection for pipetting and CO-RE mounted grippers.
 
-| Channels | Band | Hamilton Y min | Hamilton Y max |
-| --- | --- | --- | --- |
-| 8 | green | 66.0 mm | 540.5 mm |
-| 12 | yellow | 102.0 mm | 504.5 mm |
-| 16 | red | 138.0 mm | 468.5 mm |
+## Deck Carrier Templates
 
-Each edge is a travel reference, firmware Y = 3.0 mm or Y = 603.5 mm, brought in by that head span. Put a well or pickup that every channel must reach inside the band for that head. The green ends are in range for 8 channels and out of range for 12 and 16.
+Basic designs. Copy one into a final design and add the screw holes. Renders are top views of the public Onshape part studios. Download 3d STEP from the Onshape copy.
 
-This is a design limit, not a tested part, so it is not in the catalog below.
-
-## Deck Carriers
-
-Renders are top views of the public Onshape part studios. Sketches are hidden when a solid exists. Download STL and STEP from the Onshape copy.
-
-The sketch origin is `(0, 0, 0)` in a PyLabRobot carrier definition. Assignment to the deck adds 60 mm in Y. For Hamilton coordinates (`move_xyz`), add 60 mm to a Y measured from the sketch origin. For a PyLabRobot module location, measure X and Y from the sketch origin only.
+The sketch origin is `(0, 0, 0)` in a PyLabRobot carrier definition. Deck assignment puts that origin at Hamilton Y = 63 mm. For Hamilton coordinates (`move_xyz`), Y = sketch X + 63 mm. For a PyLabRobot module location, measure X and Y from the sketch origin only.
 
 | | Part | Note | Onshape |
 | --- | --- | --- | --- |
@@ -39,17 +32,27 @@ The sketch origin is `(0, 0, 0)` in a PyLabRobot carrier definition. Assignment 
 | [<img src="parts/6-slot-carrier/images/6-slot-carrier.png" alt="6-slot carrier" width="220">](parts/6-slot-carrier/) | [6-slot carrier](parts/6-slot-carrier/) | Fits 5 SBS plate footprints. Fits MFX modules, modular tipracks, or Inheco CPAC. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/ff031b042e7f10d6d1019a64) |
 | [<img src="parts/slot-slider-fixed/images/slot-slider-fixed.png" alt="slot slider, fixed" width="220">](parts/slot-slider-fixed/) | [Slot slider, fixed](parts/slot-slider-fixed/) | Fixes carriers to slot sliders on the deck. Engagement slot is z = 1.5 mm. Copy into new carrier designs. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/190f0878a2be08ca616f8049) |
 
+## Deck Carriers
+
+Production carriers. These have screw holes. All carriers fit within a 500 mm width and can be printed on a SOVOL SV08 Max 3D printer. A PyLabRobot library link will be added when the definition is published.
+
+| | Part | Note | Onshape |
+| --- | --- | --- | --- |
+| [<img src="parts/odtc-2xhhs-16ch/images/odtc-2xhhs-16ch.png" alt="ODTC 2xHHS 16ch" width="220">](parts/odtc-2xhhs-16ch/) | [ODTC 2xHHS 16ch](parts/odtc-2xhhs-16ch/) | Designed for random-access reach for up to 16 channels across all 3 mounted devices. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/0bf770a05b6110a838ca50c9) |
+| [<img src="parts/mfx-plt-car/images/mfx-plt-car.png" alt="MFX plate carrier" width="220">](parts/mfx-plt-car/) | [MFX plate carrier](parts/mfx-plt-car/) | MFX plate carrier with the module screw holes. Use the [MFX fixture plate](parts/fixtureholes-mfx/) to fit true MFX modules. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/6c37c96640e131148708a9f0) |
+
 ## Carrier Module Footprints
 
-Precisely measured screw hole locations for anything mounted to a carrier. Renders are top views of the sketch. The Onshape origin is the XY center for all individual-module definitions.
+Precisely measured screw hole locations for anything mounted to a carrier. Renders are top views. Sketches are hidden when a solid exists. The Onshape origin is the XY center for all individual-module definitions.
 
 | | Part | Note | Onshape |
 | --- | --- | --- | --- |
 | [<img src="parts/l5ac-plate-sites/images/l5ac-plate-sites.png" alt="L5AC plate sites" width="420">](parts/l5ac-plate-sites/) | [L5AC plate sites](parts/l5ac-plate-sites/) | Matches the precise deck locations of [PLT_CAR_L5AC](https://docs.pylabrobot.org/stable/resources/library/hamilton.html#plate-carriers). Sketch origin is `(0, 0, 0)` in the PyLabRobot carrier definition. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/b0b0aef60e297a2c2d7271b1) |
+| [<img src="parts/fixtureholes-mfx/images/fixtureholes-mfx.png" alt="MFX fixture plate" width="220">](parts/fixtureholes-mfx/) | [MFX fixture plate](parts/fixtureholes-mfx/) | Adapts the holes from the MFX plate carrier to actual Hamilton MFX module screw hole dimensions. This riser is required because screws otherwise interfere with slot sliders on the Hamilton deck. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/548a71ceb5913f64f17f6300) |
 
 ## Maintenance parts
 
-These are more complex than the deck carriers. Renders are isometric views, with sketches hidden. Download STL and STEP from the Onshape copy.
+These are more complex than the deck carriers. Renders are isometric views, with sketches hidden. Download STEP from the Onshape copy.
 
 | | Part | Note | Onshape |
 | --- | --- | --- | --- |
@@ -82,7 +85,7 @@ Printed in PETG. Tested on a Hamilton STAR deck: five sites, NTR nests in front,
 
 1. Open the Onshape link from the table or the part page.
 2. Sign in and copy the document into your own account.
-3. Edit the copy, and download STL or STEP from there. This repo does not write back to Onshape.
+3. Edit the copy, and download STEP from there. This repo does not write back to Onshape.
 
 The link has to be a **public** Onshape document, or people outside Genetic Assemblies cannot open or copy it.
 
@@ -92,9 +95,11 @@ Add a folder for a part that is in the public Onshape document and meant to be u
 
 Say what it is for, and, once it has been printed or machined and tested, how it was made and what was checked: material or machine, date, and the fit that mattered (deck teach, plate pose, gripper clearance).
 
+The new model must include a complete PyLabRobot definition
+
 Do not add:
 
-- Vendor CAD (Hamilton, Brooks, Inheco, and the rest). Link the manufacturer instead.
+- Vendor CAD. Link the manufacturer instead.
 - Files over 100 MB. GitHub rejects them, and this repo is meant to stay small.
 
 ## License
