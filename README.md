@@ -38,7 +38,7 @@ Production carriers. These have screw holes. All carriers fit within a 500 mm wi
 
 | | Part | Note | Onshape |
 | --- | --- | --- | --- |
-| [<img src="parts/odtc-2xhhs-16ch/images/odtc-2xhhs-16ch.png" alt="ODTC 2xHHS 16ch" width="220">](parts/odtc-2xhhs-16ch/) | [ODTC 2xHHS 16ch](parts/odtc-2xhhs-16ch/) | Designed for random-access reach for up to 16 channels across all 3 mounted devices. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/0bf770a05b6110a838ca50c9) |
+| [<img src="parts/odtc-2xhhs-16ch/images/odtc-2xhhs-16ch.png" alt="ODTC 2xHHS 16ch" width="220">](parts/odtc-2xhhs-16ch/) | [ODTC 2xHHS 16ch](parts/odtc-2xhhs-16ch/) | Designed for random-access reach for up to 16 channels across all 3 mounted devices. Can be mounted on rail 0, freeing space for 8 additional 6-slot carriers within the 54 mounting rails on STAR. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/0bf770a05b6110a838ca50c9) |
 | [<img src="parts/mfx-plt-car/images/mfx-plt-car.png" alt="MFX plate carrier" width="220">](parts/mfx-plt-car/) | [MFX plate carrier](parts/mfx-plt-car/) | MFX plate carrier with the module screw holes. Use the [MFX fixture plate](parts/fixtureholes-mfx/) to fit true MFX modules. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/6c37c96640e131148708a9f0) |
 
 ## Carrier Module Footprints
@@ -52,7 +52,7 @@ Precisely measured screw hole locations for anything mounted to a carrier. Rende
 
 ## Maintenance parts
 
-These are more complex than the deck carriers. Renders are isometric views, with sketches hidden. Download STEP from the Onshape copy.
+These are more complex than the deck carriers. Renders are isometric views, with sketches hidden. Download STEP from the Onshape copy. Although these are exact matches to Hamilton hardware, they can be manufactured and distributed by anyone as maintenance parts.
 
 | | Part | Note | Onshape |
 | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ A part page looks like this:
 ```markdown
 # MFX plate carrier
 
-Printed in PETG. Tested on a Hamilton STAR deck: five sites, NTR nests in front, plate pose matches the L5 teach.
+Printed in PLA. Tested on a Hamilton STAR deck: five sites, NTR nests in front, plate pose matches the L5 teach.
 
 ![printed carrier on the deck](images/mfx-plt-car.jpg)
 
@@ -104,6 +104,8 @@ Do not add:
 
 ## License
 
-Designs in this repository are released under the [CERN Open Hardware Licence Version 2 - Permissive](LICENSE) so they can be copied, modified, and manufactured.
+Original designs in this repository (deck carrier templates, production carriers, footprints, and the MFX fixture plate) are released under the [CERN Open Hardware Licence Version 2 - Permissive](LICENSE) so they can be copied, modified, and manufactured.
+
+The iSWAP mechanical fuse and bearing slider are exact matches to Hamilton hardware. They are not released under CERN-OHL-P. They can be manufactured and distributed by anyone as maintenance parts.
 
 Onshape documents remain in Onshape. Making one public, and linking it here, is what lets someone else clone and edit it.

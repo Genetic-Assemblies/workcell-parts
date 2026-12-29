@@ -1,15 +1,16 @@
 CERN Open Hardware Licence Version 2 - Permissive
 
-SPDX-License-Identifier: CERN-OHL-P-2.0
+Original designs in this repository are licensed under CERN-OHL-P v2: deck carrier templates, production deck carriers, carrier module footprints, and the MFX fixture plate.
 
 Copyright CERN 2020.
 
-Designs in this repository are licensed under CERN-OHL-P v2.
 The full licence is published by CERN:
 
 https://cern-ohl.web.cern.ch/
 https://ohwr.org/cern_ohl_p_v2.pdf
 https://spdx.org/licenses/CERN-OHL-P-2.0.html
 
-You may redistribute and modify this source and manufacture products
+You may redistribute and modify that source and manufacture those products
 under the terms of CERN-OHL-P v2. The text at the URLs above is the licence.
+
+The iSWAP mechanical fuse and iSWAP bearing slider are exact matches to Hamilton hardware and are not released under CERN-OHL-P. They can be manufactured and distributed by anyone as maintenance parts.

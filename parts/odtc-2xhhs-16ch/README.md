@@ -1,6 +1,6 @@
 # ODTC 2xHHS 16ch
 
-Designed for random-access reach for up to 16 channels across all 3 mounted devices. The screw holes are in the solid.
+Designed for random-access reach for up to 16 channels across all 3 mounted devices. Can be mounted on rail 0, freeing space for 8 additional 6-slot carriers within the 54 mounting rails on STAR. The screw holes are in the solid.
 
 Top view. The sketch is hidden.
 
