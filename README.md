@@ -1,14 +1,16 @@
 # workcell-parts
 
+Hamilton STAR carriers are frequently sold second-hand for ~$1k each. This repo is a solution for labs that need custom carriers. 3D printing and CNC machining designs from this repo offer a significantly cheaper, faster, and more customizable solution.
+
 Fixtures, carriers, nests, and mounts from the Genetic Assemblies workcell.
 
 Clone the Onshape document, edit your copy, and download the STL or STEP from Onshape. This repo stays light: a catalog, pictures, pylabrobot definition, and notes. It is not a dump of every export.
 
-## Design for a liquid handler
-
-Channels are 9 mm apart, so the head span is (channels − 1) × 9 mm. The [range model](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/2c42b647f9e4d5b911b1a291) draws each span in from the STAR channel limits, firmware Y = 6.0 mm and Y = 606.5 mm. The instrument is rotated 90° from Onshape for easy editing on a wider screen, so Onshape X is Hamilton Y. Firmware Hamilton Y is Onshape X plus 63 mm, same sign. The document origin is firmware Y = 63 mm, not Y = 0.
+## Design for a Hamilton STAR(let) liquid handler
 
 <img src="images/hamilton-y-range.png" alt="Firmware Hamilton Y limits on the L5AC plate sites for 8, 10, 12, and 16 channels" width="920">
+
+*Firmware Hamilton Y limits on the L5AC plate sites. [How these ranges are drawn](hamilton-starlet/).*
 
 | Channels | Band | Span | Hamilton Y min | Hamilton Y max |
 | --- | --- | --- | --- | --- |
@@ -21,16 +23,16 @@ If random-access pipetting is required, ensure the center of the edgemost well i
 
 ## Deck Carrier Templates
 
-Basic designs. Copy one into a final design and add the screw holes. Renders are top views of the public Onshape part studios. Download 3d STEP from the Onshape copy.
+Basic designs. Copy one into a final design and add the screw holes. Solid renders are top views. Sketch-only catalog images are top views of the public Onshape sketch, not screenshots. Dimensioned drawings are screenshots and live on the part page. Download 3d STEP from the Onshape copy.
 
 The sketch origin is `(0, 0, 0)` in a PyLabRobot carrier definition. Deck assignment puts that origin at Hamilton Y = 63 mm. For Hamilton coordinates (`move_xyz`), Y = sketch X + 63 mm. For a PyLabRobot module location, measure X and Y from the sketch origin only.
 
 | | Part | Note | Onshape |
 | --- | --- | --- | --- |
-| [<img src="parts/7-slot-carrier-extended/images/7-slot-carrier-extended.png" alt="7-slot carrier, extended" width="220">](parts/7-slot-carrier-extended/) | [7-slot carrier, extended](parts/7-slot-carrier-extended/) | Extends into the motion range of the autoload. Useful for the butt end of a thermal cycler. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/acc0d634aa16222a57145e5d) |
-| [<img src="parts/7-slot-carrier/images/7-slot-carrier.png" alt="7-slot carrier" width="220">](parts/7-slot-carrier/) | [7-slot carrier](parts/7-slot-carrier/) | For wider items like thermal cyclers and heater shakers. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/7253de91f8ce887cf365cd51) |
-| [<img src="parts/6-slot-carrier/images/6-slot-carrier.png" alt="6-slot carrier" width="220">](parts/6-slot-carrier/) | [6-slot carrier](parts/6-slot-carrier/) | Fits 5 SBS plate footprints. Fits MFX modules, modular tipracks, or Inheco CPAC. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/ff031b042e7f10d6d1019a64) |
-| [<img src="parts/slot-slider-fixed/images/slot-slider-fixed.png" alt="slot slider, fixed" width="220">](parts/slot-slider-fixed/) | [Slot slider, fixed](parts/slot-slider-fixed/) | Fixes carriers to slot sliders on the deck. Engagement slot is z = 1.5 mm. Copy into new carrier designs. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/190f0878a2be08ca616f8049) |
+| [<img src="parts/7-slot-carrier-extended/images/7-slot-carrier-extended.png" alt="7-slot carrier, extended" width="280">](parts/7-slot-carrier-extended/) | [7-slot carrier, extended](parts/7-slot-carrier-extended/) | Extends into the motion range of the autoload. Useful for the butt end of a thermal cycler. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/acc0d634aa16222a57145e5d) |
+| [<img src="parts/7-slot-carrier/images/7-slot-carrier.png" alt="7-slot carrier" width="280">](parts/7-slot-carrier/) | [7-slot carrier](parts/7-slot-carrier/) | For wider items like thermal cyclers and heater shakers. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/7253de91f8ce887cf365cd51) |
+| [<img src="parts/6-slot-carrier/images/6-slot-carrier.png" alt="6-slot carrier" width="280">](parts/6-slot-carrier/) | [6-slot carrier](parts/6-slot-carrier/) | Fits 5 SBS plate footprints. Fits MFX modules, modular tipracks, or Inheco CPAC. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/ff031b042e7f10d6d1019a64) |
+| [<img src="parts/slot-slider-fixed/images/slot-slider-fixed.png" alt="slot slider, fixed" width="280">](parts/slot-slider-fixed/) | [Slot slider, fixed](parts/slot-slider-fixed/) | Fixes carriers to slot sliders on the deck. Engagement slot is z = 1.5 mm. Copy into new carrier designs. Designs that use this slider are not movable with the autoload. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/190f0878a2be08ca616f8049) |
 
 ## Deck Carriers
 
@@ -38,17 +40,21 @@ Production carriers. These have screw holes. All carriers fit within a 500 mm wi
 
 | | Part | Note | Onshape |
 | --- | --- | --- | --- |
-| [<img src="parts/odtc-2xhhs-16ch/images/odtc-2xhhs-16ch.png" alt="ODTC 2xHHS 16ch" width="220">](parts/odtc-2xhhs-16ch/) | [ODTC 2xHHS 16ch](parts/odtc-2xhhs-16ch/) | Designed for random-access reach for up to 16 channels across all 3 mounted devices. Can be mounted on rail 0, freeing space for 8 additional 6-slot carriers within the 54 mounting rails on STAR. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/0bf770a05b6110a838ca50c9) |
-| [<img src="parts/mfx-plt-car/images/mfx-plt-car.png" alt="MFX plate carrier" width="220">](parts/mfx-plt-car/) | [MFX plate carrier](parts/mfx-plt-car/) | MFX plate carrier with the module screw holes. Use the [MFX fixture plate](parts/fixtureholes-mfx/) to fit true MFX modules. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/6c37c96640e131148708a9f0) |
+| [<img src="parts/odtc-2xhhs-16ch/images/odtc-2xhhs-16ch.png" alt="ODTC 2xHHS 16ch" width="280">](parts/odtc-2xhhs-16ch/) | [ODTC 2xHHS 16ch](parts/odtc-2xhhs-16ch/) | Designed for random-access reach for up to 16 channels across all 3 mounted devices. Can be mounted on rail 0, freeing space for 8 additional 6-slot carriers within the 54 mounting rails on STAR. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/0bf770a05b6110a838ca50c9) |
+| [<img src="parts/mfx-plt-car/images/mfx-plt-car.png" alt="MFX plate carrier" width="280">](parts/mfx-plt-car/) | [MFX plate carrier](parts/mfx-plt-car/) | MFX plate carrier with the module screw holes. Use the [MFX fixture plate](parts/fixtureholes-mfx/) to fit true MFX modules. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/6c37c96640e131148708a9f0) |
+| [<img src="parts/mfx-shaker-car/images/mfx-shaker-car.png" alt="MFX shaker car" width="280">](parts/mfx-shaker-car/) | [MFX shaker car](parts/mfx-shaker-car/) | Interchangeable fixture for 4x horizontal or 3x vertical Hamilton heater shakers on the same carrier. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/e7a3d9e519ee41990604d38f) |
 
 ## Carrier Module Footprints
 
-Precisely measured screw hole locations for anything mounted to a carrier. Renders are top views. Sketches are hidden when a solid exists. The Onshape origin is the XY center for all individual-module definitions.
+Precisely measured screw hole locations for anything mounted to a carrier. Catalog images are top views of the public Onshape sketch, not the dimensioned sketches. Open a part page for the dimensioned sketch. The Onshape origin is the XY center for all individual-module definitions.
 
 | | Part | Note | Onshape |
 | --- | --- | --- | --- |
-| [<img src="parts/l5ac-plate-sites/images/l5ac-plate-sites.png" alt="L5AC plate sites" width="420">](parts/l5ac-plate-sites/) | [L5AC plate sites](parts/l5ac-plate-sites/) | Matches the precise deck locations of [PLT_CAR_L5AC](https://docs.pylabrobot.org/stable/resources/library/hamilton.html#plate-carriers). Sketch origin is `(0, 0, 0)` in the PyLabRobot carrier definition. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/b0b0aef60e297a2c2d7271b1) |
-| [<img src="parts/fixtureholes-mfx/images/fixtureholes-mfx.png" alt="MFX fixture plate" width="220">](parts/fixtureholes-mfx/) | [MFX fixture plate](parts/fixtureholes-mfx/) | Adapts the holes from the MFX plate carrier to actual Hamilton MFX module screw hole dimensions. This riser is required because screws otherwise interfere with slot sliders on the Hamilton deck. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/548a71ceb5913f64f17f6300) |
+| [<img src="parts/l5ac-plate-sites/images/l5ac-plate-sites.png" alt="L5AC plate sites" width="280">](parts/l5ac-plate-sites/) | [L5AC plate sites](parts/l5ac-plate-sites/) | Matches the precise deck locations of [PLT_CAR_L5AC](https://docs.pylabrobot.org/stable/resources/library/hamilton.html#plate-carriers). Sketch origin is `(0, 0, 0)` in the PyLabRobot carrier definition. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/b0b0aef60e297a2c2d7271b1) |
+| [<img src="parts/odtc-module-footprint/images/odtc-module-footprint.png" alt="ODTC module footprint" width="280">](parts/odtc-module-footprint/) | [ODTC module footprint](parts/odtc-module-footprint/) | Inheco ODTC 96/384. Onshape origin is the module center. The plate-site point is at sketch X = 64 mm. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/e2086cb44df692cfa8839059) |
+| [<img src="parts/inheco-cpac/images/inheco-cpac.png" alt="Inheco CPAC footprint" width="280">](parts/inheco-cpac/) | [Inheco CPAC](parts/inheco-cpac/) | Inheco CPAC module outline. Sketch only. Onshape origin is the module center. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/e3f3e810470d0fd41468e8cf) |
+| [<img src="parts/hamilton-heater-shaker/images/hamilton-heater-shaker.png" alt="Hamilton Heater Shaker footprint" width="280">](parts/hamilton-heater-shaker/) | [Hamilton Heater Shaker](parts/hamilton-heater-shaker/) | Hamilton Heater Shaker 199034 module outline. Sketch only. Onshape origin is the module center. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/1dcd4981338bb23c6f4bcb12) |
+| [<img src="parts/fixtureholes-mfx/images/fixtureholes-mfx.png" alt="MFX fixture plate" width="280">](parts/fixtureholes-mfx/) | [MFX fixture plate](parts/fixtureholes-mfx/) | Adapts the holes from the MFX plate carrier to actual Hamilton MFX module screw hole dimensions. This riser is required because screws otherwise interfere with slot sliders on the Hamilton deck. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/548a71ceb5913f64f17f6300) |
 
 ## Maintenance parts
 
@@ -56,8 +62,8 @@ These are more complex than the deck carriers. Renders are isometric views, with
 
 | | Part | Note | Onshape |
 | --- | --- | --- | --- |
-| [<img src="parts/iswap-mechanical-fuse/images/iswap-mechanical-fuse.png" alt="iSWAP mechanical fuse" width="220">](parts/iswap-mechanical-fuse/) | [iSWAP mechanical fuse](parts/iswap-mechanical-fuse/) | 3D printed with supports, or machined in aluminum. | [copy](https://cad.onshape.com/documents/f614e90736b0be483a538a88/w/cf561419d96fdba96eabfee7/e/54835fd28bb67db4873f3e8f) |
-| [<img src="parts/iswap-bearing-slider/images/iswap-bearing-slider.png" alt="iSWAP bearing slider" width="220">](parts/iswap-bearing-slider/) | [iSWAP bearing slider](parts/iswap-bearing-slider/) | Must machine in brass to prevent galling of internal threads during repeated service adjustments. | [copy](https://cad.onshape.com/documents/f614e90736b0be483a538a88/w/cf561419d96fdba96eabfee7/e/44859527152fdfb507059583) |
+| [<img src="parts/iswap-mechanical-fuse/images/iswap-mechanical-fuse.png" alt="iSWAP mechanical fuse" width="280">](parts/iswap-mechanical-fuse/) | [iSWAP mechanical fuse](parts/iswap-mechanical-fuse/) | 3D printed with supports, or machined in aluminum. | [copy](https://cad.onshape.com/documents/f614e90736b0be483a538a88/w/cf561419d96fdba96eabfee7/e/54835fd28bb67db4873f3e8f) |
+| [<img src="parts/iswap-bearing-slider/images/iswap-bearing-slider.png" alt="iSWAP bearing slider" width="280">](parts/iswap-bearing-slider/) | [iSWAP bearing slider](parts/iswap-bearing-slider/) | Must machine in brass to prevent galling of internal threads during repeated service adjustments. | [copy](https://cad.onshape.com/documents/f614e90736b0be483a538a88/w/cf561419d96fdba96eabfee7/e/44859527152fdfb507059583) |
 
 ## How a part is linked
 
