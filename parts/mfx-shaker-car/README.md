@@ -1,4 +1,4 @@
-# MFX shaker car
+# MFX shaker carrier
 
 Interchangeable fixture for 4x horizontal or 3x vertical Hamilton heater shakers on the same carrier.
 

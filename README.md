@@ -23,7 +23,7 @@ If random-access pipetting is required, ensure the center of the edgemost well i
 
 ## Deck Carrier Templates
 
-Basic designs. Copy one into a final design and add the screw holes. Solid renders are top views. Sketch-only catalog images are top views of the public Onshape sketch, not screenshots. Dimensioned drawings are screenshots and live on the part page. Download 3d STEP from the Onshape copy.
+Basic designs. Copy one into a final design and add the screw holes. Solid renders are Onshape shaded top previews with a transparent background, not screenshots. Sketch-only catalog images are top views of the public Onshape sketch on a white background. Dimensioned drawings are screenshots and live on the part page. Download 3d STEP from the Onshape copy.
 
 The sketch origin is `(0, 0, 0)` in a PyLabRobot carrier definition. Deck assignment puts that origin at Hamilton Y = 63 mm. For Hamilton coordinates (`move_xyz`), Y = sketch X + 63 mm. For a PyLabRobot module location, measure X and Y from the sketch origin only.
 
@@ -42,19 +42,19 @@ Production carriers. These have screw holes. All carriers fit within a 500 mm wi
 | --- | --- | --- | --- |
 | [<img src="parts/odtc-2xhhs-16ch/images/odtc-2xhhs-16ch.png" alt="ODTC 2xHHS 16ch" width="320">](parts/odtc-2xhhs-16ch/) | [ODTC 2xHHS 16ch](parts/odtc-2xhhs-16ch/) | Designed for random-access reach for up to 16 channels across all 3 mounted devices. Can be mounted on rail 0, freeing space for 8 additional 6-slot carriers within the 54 mounting rails on STAR. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/0bf770a05b6110a838ca50c9) |
 | [<img src="parts/mfx-plt-car/images/mfx-plt-car.png" alt="MFX plate carrier" width="320">](parts/mfx-plt-car/) | [MFX plate carrier](parts/mfx-plt-car/) | MFX plate carrier with the module screw holes. Use the [MFX fixture plate](parts/fixtureholes-mfx/) to fit true MFX modules. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/6c37c96640e131148708a9f0) |
-| [<img src="parts/mfx-shaker-car/images/mfx-shaker-car.png" alt="MFX shaker car" width="320">](parts/mfx-shaker-car/) | [MFX shaker car](parts/mfx-shaker-car/) | Interchangeable fixture for 4x horizontal or 3x vertical Hamilton heater shakers on the same carrier. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/e7a3d9e519ee41990604d38f) |
+| [<img src="parts/mfx-shaker-car/images/mfx-shaker-car.png" alt="MFX shaker carrier" width="320">](parts/mfx-shaker-car/) | [MFX shaker carrier](parts/mfx-shaker-car/) | Interchangeable fixture for 4x horizontal or 3x vertical Hamilton heater shakers on the same carrier. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/e7a3d9e519ee41990604d38f) |
 
 ## Carrier Module Footprints
 
-Precisely measured screw hole locations for anything mounted to a carrier. Catalog images are top views of the public Onshape sketch, not the dimensioned sketches. Open a part page for the dimensioned sketch. The Onshape origin is the XY center for all individual-module definitions.
+Precisely measured screw hole locations for anything mounted to a carrier. The fixture plate is a shaded top preview. The other catalog images are top views of the public Onshape sketch, not the dimensioned sketches. Open a part page for the dimensioned sketch. The Onshape origin is the XY center for all individual-module definitions.
 
 | | Part | Note | Onshape |
 | --- | --- | --- | --- |
+| [<img src="parts/fixtureholes-mfx/images/fixtureholes-mfx.png" alt="MFX fixture plate" width="320">](parts/fixtureholes-mfx/) | [MFX fixture plate](parts/fixtureholes-mfx/) | Adapts the holes from the MFX plate carrier to actual Hamilton MFX module screw hole dimensions. This riser is required because screws otherwise interfere with slot sliders on the Hamilton deck. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/548a71ceb5913f64f17f6300) |
 | [<img src="parts/l5ac-plate-sites/images/l5ac-plate-sites.png" alt="L5AC plate sites" width="320">](parts/l5ac-plate-sites/) | [L5AC plate sites](parts/l5ac-plate-sites/) | Matches the precise deck locations of [PLT_CAR_L5AC](https://docs.pylabrobot.org/stable/resources/library/hamilton.html#plate-carriers). Sketch origin is `(0, 0, 0)` in the PyLabRobot carrier definition. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/b0b0aef60e297a2c2d7271b1) |
 | [<img src="parts/odtc-module-footprint/images/odtc-module-footprint.png" alt="ODTC module footprint" width="320">](parts/odtc-module-footprint/) | [ODTC module footprint](parts/odtc-module-footprint/) | Inheco ODTC 96/384. Onshape origin is the module center. The plate-site point is at sketch X = 64 mm. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/e2086cb44df692cfa8839059) |
 | [<img src="parts/inheco-cpac/images/inheco-cpac.png" alt="Inheco CPAC footprint" width="320">](parts/inheco-cpac/) | [Inheco CPAC](parts/inheco-cpac/) | Inheco CPAC module outline. Sketch only. Onshape origin is the module center. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/e3f3e810470d0fd41468e8cf) |
 | [<img src="parts/hamilton-heater-shaker/images/hamilton-heater-shaker.png" alt="Hamilton Heater Shaker footprint" width="320">](parts/hamilton-heater-shaker/) | [Hamilton Heater Shaker](parts/hamilton-heater-shaker/) | Hamilton Heater Shaker 199034 module outline. Sketch only. Onshape origin is the module center. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/1dcd4981338bb23c6f4bcb12) |
-| [<img src="parts/fixtureholes-mfx/images/fixtureholes-mfx.png" alt="MFX fixture plate" width="320">](parts/fixtureholes-mfx/) | [MFX fixture plate](parts/fixtureholes-mfx/) | Adapts the holes from the MFX plate carrier to actual Hamilton MFX module screw hole dimensions. This riser is required because screws otherwise interfere with slot sliders on the Hamilton deck. | [copy](https://cad.onshape.com/documents/81023851edd9cbabee8bae06/w/bd4a7f115933b768987c02f1/e/548a71ceb5913f64f17f6300) |
 
 ## Maintenance parts
 
